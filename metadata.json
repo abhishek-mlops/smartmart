@@ -1,0 +1,6 @@
+{
+  "name": "SmartMart AI",
+  "description": "GPU-accelerated retail inventory intelligence platform providing executive dashboards, sales analytics, supplier ratings, low stock warnings, and an interactive Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
