@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { Product, Sale, Supplier, Forecast, Recommendation, Alert, User } from '../src/types.js';
+import { Product, Sale, Supplier, Forecast, Recommendation, Alert, User } from './types.js';
 
 // Cache file path
 const CACHE_FILE = path.join(process.cwd(), 'data_cache.json');

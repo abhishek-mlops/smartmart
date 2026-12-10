@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { JAVA_CODES } from '../data/slides-data';
+import { JAVA_CODES } from './slides-data';
 import { Copy, Check, FileCode2, Terminal, Code2, AlertCircle } from 'lucide-react';
 
 export default function CodeCenter() {

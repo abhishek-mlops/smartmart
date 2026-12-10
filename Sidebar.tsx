@@ -18,7 +18,7 @@ import {
   LogOut,
   ShoppingBag
 } from 'lucide-react';
-import { User } from '../types.js';
+import { User } from './types.js';
 
 interface SidebarProps {
   currentTab: string;

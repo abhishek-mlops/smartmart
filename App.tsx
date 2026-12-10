@@ -4,19 +4,19 @@
  */
 
 import React, { useState, useEffect } from 'react';
-import LoginView from './components/LoginView';
-import Sidebar from './components/Sidebar';
-import Header from './components/Header';
-import DashboardView from './components/DashboardView';
-import SalesView from './components/SalesView';
-import InventoryView from './components/InventoryView';
-import ForecastView from './components/ForecastView';
-import SuppliersView from './components/SuppliersView';
-import AnalyticsView from './components/AnalyticsView';
-import AlertsView from './components/AlertsView';
-import ReportsView from './components/ReportsView';
-import AiAssistantView from './components/AiAssistantView';
-import SettingsView from './components/SettingsView';
+import LoginView from './LoginView';
+import Sidebar from './Sidebar';
+import Header from './Header';
+import DashboardView from './DashboardView';
+import SalesView from './SalesView';
+import InventoryView from './InventoryView';
+import ForecastView from './ForecastView';
+import SuppliersView from './SuppliersView';
+import AnalyticsView from './AnalyticsView';
+import AlertsView from './AlertsView';
+import ReportsView from './ReportsView';
+import AiAssistantView from './AiAssistantView';
+import SettingsView from './SettingsView';
 import { User, Product, Sale, Supplier, Recommendation, Alert, DashboardSummary, CategoryStats, RollingAveragePoint } from './types';
 
 export default function App() {

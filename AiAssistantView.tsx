@@ -8,7 +8,7 @@ import {
   Bot, Send, Sparkles, MessageSquare, Loader2, ArrowRightLeft, 
   HelpCircle, RefreshCw, BarChart4, AlertOctagon, CheckSquare
 } from 'lucide-react';
-import { ChatMessage } from '../types.js';
+import { ChatMessage } from './types.js';
 
 export default function AiAssistantView() {
   const [query, setQuery] = useState('');

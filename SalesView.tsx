@@ -9,7 +9,7 @@ import {
   Tag, Info, TrendingUp, AlertCircle
 } from 'lucide-react';
 import { BarChart, Bar, ResponsiveContainer, XAxis, YAxis, Tooltip, CartesianGrid } from 'recharts';
-import { Sale } from '../types.js';
+import { Sale } from './types.js';
 
 interface SalesViewProps {
   sales: (Sale & { productName: string; category: string })[];

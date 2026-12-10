@@ -1,5 +1,5 @@
 import pptxgen from 'pptxgenjs';
-import { SlideContent } from '../types';
+import { SlideContent } from './types';
 
 export function exportToPPTX(slides: SlideContent[], presenterName: string, presenterRole: string) {
   const pptx = new pptxgen();

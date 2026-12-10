@@ -4,7 +4,7 @@
  */
 
 import { bigQueryService } from './bigquery-service.js';
-import { Product, Sale, Supplier } from '../src/types.js';
+import { Product, Sale, Supplier } from './types.js';
 import { dataStore } from './data-store.js';
 
 export interface SparkPipelineReport {

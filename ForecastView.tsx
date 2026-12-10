@@ -11,7 +11,7 @@ import {
   Compass, ShieldCheck, ShoppingCart, HelpCircle, AlertTriangle, 
   Sparkles, Calendar, CalendarCheck2, ArrowRightLeft, Info
 } from 'lucide-react';
-import { Product, Recommendation } from '../types.js';
+import { Product, Recommendation } from './types.js';
 
 interface ForecastViewProps {
   products: Product[];

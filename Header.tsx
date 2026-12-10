@@ -5,7 +5,7 @@
 
 import React, { useState } from 'react';
 import { Bell, RefreshCw, Database, CloudLightning, ShieldCheck, Sun, Moon } from 'lucide-react';
-import { User, Alert } from '../types.js';
+import { User, Alert } from './types.js';
 
 interface HeaderProps {
   user: User | null;

@@ -8,7 +8,7 @@ import {
   Bell, AlertTriangle, ShieldCheck, Hourglass, Truck, 
   HelpCircle, ArrowUpRight, TrendingDown
 } from 'lucide-react';
-import { Alert } from '../types.js';
+import { Alert } from './types.js';
 
 interface AlertsViewProps {
   alerts: Alert[];

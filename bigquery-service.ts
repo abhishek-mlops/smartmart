@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { Product, Sale, Supplier, Forecast, Recommendation } from '../src/types.js';
+import { Product, Sale, Supplier, Forecast, Recommendation } from './types.js';
 import { dataStore } from './data-store.js';
 
 // Lazy load BigQuery to prevent applet crash if GCP credentials are not active.

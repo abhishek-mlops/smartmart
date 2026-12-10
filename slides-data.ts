@@ -1,4 +1,4 @@
-import { SlideContent, QuizQuestion } from '../types';
+import { SlideContent, QuizQuestion } from './types';
 
 export const DEFAULT_SLIDES: SlideContent[] = [
   {

@@ -8,7 +8,7 @@ import {
   Users, Star, Calendar, AlertCircle, ShoppingBag, ShieldCheck, 
   TrendingDown, TrendingUp, DollarSign, Award, Truck
 } from 'lucide-react';
-import { Supplier } from '../types.js';
+import { Supplier } from './types.js';
 
 interface SuppliersViewProps {
   suppliers: Supplier[];

@@ -6,14 +6,14 @@
 import express from 'express';
 import path from 'path';
 import { createServer as createViteServer } from 'vite';
-import { bigQueryService } from './server/bigquery-service.js';
-import { gcsService } from './server/gcs-service.js';
-import { SparkPipeline } from './server/spark-pipeline.js';
-import { RapidsAnalytics } from './server/rapids-analytics.js';
-import { ForecastModule } from './server/forecast-module.js';
-import { GeminiService } from './server/gemini-service.js';
-import { dataStore } from './server/data-store.js';
-import { Product } from './src/types.js';
+import { bigQueryService } from './bigquery-service.js';
+import { gcsService } from './gcs-service.js';
+import { SparkPipeline } from './spark-pipeline.js';
+import { RapidsAnalytics } from './rapids-analytics.js';
+import { ForecastModule } from './forecast-module.js';
+import { GeminiService } from './gemini-service.js';
+import { dataStore } from './data-store.js';
+import { Product } from './types.js';
 
 async function startServer() {
   const app = express();
