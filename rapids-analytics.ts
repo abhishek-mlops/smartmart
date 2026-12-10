@@ -4,7 +4,7 @@
  */
 
 import { bigQueryService } from './bigquery-service.js';
-import { Product, Sale } from '../src/types.js';
+import { Product, Sale } from './types.js';
 
 export interface AbcClassification {
   productId: string;

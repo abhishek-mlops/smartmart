@@ -4,7 +4,7 @@
  */
 
 import { bigQueryService } from './bigquery-service.js';
-import { Forecast, Product, Sale } from '../src/types.js';
+import { Forecast, Product, Sale } from './types.js';
 import { dataStore } from './data-store.js';
 
 export interface ForecastSummaryPoint {

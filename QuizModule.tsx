@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { QUIZ_QUESTIONS } from '../data/slides-data';
+import { QUIZ_QUESTIONS } from './slides-data';
 import { Check, X, Award, RotateCcw, ArrowRight, HelpCircle, GraduationCap } from 'lucide-react';
 
 export default function QuizModule() {

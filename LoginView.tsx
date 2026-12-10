@@ -8,7 +8,7 @@ import {
   ShoppingBag, ShieldCheck, Lock, UserCheck, 
   HelpCircle, Sparkles, Cpu, CpuIcon
 } from 'lucide-react';
-import { User } from '../types.js';
+import { User } from './types.js';
 
 interface LoginViewProps {
   onLogin: (user: User) => void;

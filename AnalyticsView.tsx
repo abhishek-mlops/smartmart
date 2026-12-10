@@ -8,7 +8,7 @@ import {
   Zap, Cpu, Table, FileCode, ShieldCheck, 
   Search, ArrowRight, BarChart2, CheckCircle, Percent
 } from 'lucide-react';
-import { CategoryStats } from '../types.js';
+import { CategoryStats } from './types.js';
 
 interface AnalyticsViewProps {
   categoryStats: CategoryStats[];

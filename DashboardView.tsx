@@ -12,7 +12,7 @@ import {
   DollarSign, Package, AlertTriangle, Sparkles, Hourglass, ShieldAlert,
   ArrowRight, ShieldCheck, Zap, TrendingUp
 } from 'lucide-react';
-import { DashboardSummary, CategoryStats, RollingAveragePoint } from '../types.js';
+import { DashboardSummary, CategoryStats, RollingAveragePoint } from './types.js';
 
 interface DashboardViewProps {
   summary: DashboardSummary;

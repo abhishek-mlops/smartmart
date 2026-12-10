@@ -8,7 +8,7 @@ import {
   Package, Plus, Edit3, Trash2, Search, Filter, AlertTriangle, 
   Warehouse, ShieldAlert, CheckCircle2, X, ShoppingBag, HelpCircle
 } from 'lucide-react';
-import { Product } from '../types.js';
+import { Product } from './types.js';
 
 interface InventoryViewProps {
   products: Product[];
