@@ -17,7 +17,7 @@ import { Product } from './types.js';
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   // Middleware to parse JSON payloads up to 10MB (for CSV uploads)
   app.use(express.json({ limit: '10mb' }));
